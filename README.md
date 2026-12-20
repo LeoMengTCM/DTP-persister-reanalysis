@@ -36,3 +36,7 @@ object used only for the embedding comparison in Fig. S1d.
 
 Python 3.11: scanpy 1.11, decoupler 2.1, anndata, statsmodels, scikit-learn,
 adjustText, matplotlib. R 4.6: edgeR 4.10, limma, jsonlite.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
